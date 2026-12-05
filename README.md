@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/fastfetch-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/fastfetch-light.svg" />
-    <img alt="lonnet fastfetch" src="assets/fastfetch-light.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/fastfetch-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/fastfetch-light.svg?v=2" />
+    <img alt="lonnet fastfetch" src="assets/fastfetch-light.svg?v=2" width="100%" />
   </picture>
 </p>
 
